@@ -37,6 +37,15 @@ def goles_por_fecha(base):
     return consultar(base, "goles_por_fecha")
 
 
+def posiciones(base) -> list[tuple]:
+    """Devuelve la tabla de posiciones ordenada por puntos, diferencia de gol y goles a favor."""
+    return consultar(base, "consulta_posiciones")
+
+
 if __name__ == "__main__":
-    for fecha, goles in goles_por_fecha(cargar()):
+    base = cargar()
+    for fecha, goles in goles_por_fecha(base):
         print(f"Fecha {fecha}: {goles} goles")
+    for puesto, fila in enumerate(posiciones(base), start=1):
+        equipo, pj, pg, pe, pp, gf, gc, dg, pts = fila
+        print(f"{puesto}. {equipo} - PJ{pj} PG{pg} PE{pe} PP{pp} GF{gf} GC{gc} DG{dg} Pts{pts}")

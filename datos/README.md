@@ -10,3 +10,12 @@
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `python liga.py`
+
+## Implementado: tabla de posiciones
+
+`posiciones(base)` (en `liga.py`, consulta `sql/consulta_posiciones.sql`) devuelve la tabla
+ordenada por puntos (3 victoria, 1 empate), y en caso de empate por diferencia de gol y después
+goles a favor. Los partidos sin jugar (fecha 3) no cuentan. Ver spec en
+`specs/tabla-posiciones/spec.md`.
+
+Probar a mano: `python liga.py` (la tabla se imprime después de los goles por fecha).

@@ -9,7 +9,7 @@ Stack: Python, SQL (SQLite), pytest. Además de [general.md](general.md).
 | Módulos Python | `snake_case.py` | `liga.py` |
 | Funciones y variables | `snake_case` | `goles_por_fecha` |
 | Constantes | `UPPER_SNAKE_CASE` | `RAIZ` |
-| Consultas SQL | `sql/<nombre_consulta>.sql` | `goles_por_fecha.sql` |
+| Consultas SQL | `sql/consulta_<nombre>.sql` | `consulta_goles_por_fecha.sql` |
 | CSV | `data/<plural>.csv` | `partidos.csv` |
 | Tablas y columnas SQL | `snake_case`, plural la tabla | `partidos`, `goles_local` |
 | Tests | `tests/test_<tema>.py` | `test_liga.py` |
@@ -36,7 +36,7 @@ tests/        pytest
 - Siempre columnas explícitas; prohibido `SELECT *`.
 - Siempre alias con `AS`. Parámetros con `?`, nunca concatenar strings.
 - Partidos sin jugar tienen goles `NULL`: se tratan explícitamente.
-- Consulta: máximo 25 líneas.
+- Consulta: máximo 15 líneas.
 
 ## Python
 
